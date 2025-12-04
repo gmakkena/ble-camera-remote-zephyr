@@ -1,4 +1,0 @@
-west:
-  command: /Users/gsm/zephyrproject/.venv/bin/west build -b xiao_ble -- -DSHIELD=seeed_xiao_expansion_board
-  topdir: /Users/gsm/zephyrproject
-  version: 1.5.0
